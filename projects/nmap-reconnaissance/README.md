@@ -61,6 +61,18 @@ Examples of identified services included:
 | 5432 | PostgreSQL | PostgreSQL 8.3 |
 | 6667 | IRC | UnrealIRCd |
 
+### Initial Port Scan — Evidence
+
+The following screenshots show the results of the initial Nmap TCP SYN scan.
+
+**Screenshot 1 — Port discovery**
+
+![Nmap initial scan - part 1](nmap-initial-scan-1.webp.PNG)
+
+**Screenshot 2 — Open ports and services**
+
+![Nmap initial scan - part 2](nmap-initial-scan-2.webp.JPG)
+
 ## 5. Findings and Analysis
 
 The scan revealed multiple exposed network services, including legacy protocols and outdated software versions.
